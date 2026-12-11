@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /checkout/
+
+Sitemap: https://salubriousbotanica.com/sitemap.xml

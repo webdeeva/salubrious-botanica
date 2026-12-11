@@ -1,2 +1,16 @@
 [build]
   publish = "."
+
+# One address for search engines: the netlify.app copy redirects to the real domain.
+[[redirects]]
+  from = "https://salubrious-botanica.netlify.app/*"
+  to = "https://salubriousbotanica.com/:splat"
+  status = 301
+  force = true
+
+# Keep function source out of the published site.
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
